@@ -1,4 +1,20 @@
 {
-  "categories": [],
-  "songs": []
+  "categories": [
+    {
+      "id": "chaabi_online",
+      "title": "Chaabi Online",
+      "subtitle": "Écoute & Téléchargement",
+      "artwork": "wave"
+    }
+  ],
+  "songs": [
+    {
+      "id": "online_01",
+      "categoryId": "chaabi_online",
+      "title": "El Bhiri - Ktabt Lik Braya",
+      "subtitle": "Chaabi Maroc • Online",
+      "duration": "06:26",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/El_Bhiri_-_Ktabt_Lik_Braya_Chaabi_.mp3.pm.mp3"
+    }
+  ]
 }
