@@ -2,8 +2,8 @@
   "categories": [
     {
       "id": "chaabi_online",
-      "title": "Chaabi Online",
-      "subtitle": "Écoute & Téléchargement",
+      "title": "Chaabi Online 2026",
+      "subtitle": "Nouveautés & Cocktails • Streaming",
       "artwork": "wave"
     }
   ],
@@ -15,6 +15,198 @@
       "subtitle": "Chaabi Maroc • Online",
       "duration": "06:26",
       "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/El_Bhiri_-_Ktabt_Lik_Braya_Chaabi_.mp3.pm.mp3"
+    },
+    {
+      "id": "online_02",
+      "categoryId": "chaabi_online",
+      "title": "3arfak Badala",
+      "subtitle": "Chaabi Maroc • Online",
+      "duration": "05:00",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/3arfak.badala.mp3"
+    },
+    {
+      "id": "online_03",
+      "categoryId": "chaabi_online",
+      "title": "9oli Liya Ana",
+      "subtitle": "Chaabi Maroc • Online",
+      "duration": "07:45",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/9oli.liya.ana.mp3"
+    },
+    {
+      "id": "online_04",
+      "categoryId": "chaabi_mariage",
+      "title": "Ambiance de Folie",
+      "subtitle": "Chaabi Mariage • Online",
+      "duration": "08:15",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Ambiance.de.Folie.mp3"
+    },
+    {
+      "id": "online_05",
+      "categoryId": "chaabi_nayda",
+      "title": "Awd Dardak",
+      "subtitle": "Chaabi Nayda • Online",
+      "duration": "10:30",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/AWD.DARDAK.mp3"
+    },
+    {
+      "id": "online_06",
+      "categoryId": "chaabi_classic",
+      "title": "Ayta Authentique",
+      "subtitle": "Chaabi Classic • Online",
+      "duration": "04:45",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Ayta.mp3"
+    },
+    {
+      "id": "online_07",
+      "categoryId": "chaabi_classic",
+      "title": "Badrouabi Lhassania",
+      "subtitle": "Chaabi Classic • Online",
+      "duration": "06:20",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/badrouabi.lhassania.mp3"
+    },
+    {
+      "id": "online_08",
+      "categoryId": "chaabi_classic",
+      "title": "Chaabi Maroc Lhayt",
+      "subtitle": "Chaabi Classic • Online",
+      "duration": "07:50",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Maroc.Lhayt.mp3"
+    },
+    {
+      "id": "online_09",
+      "categoryId": "chaabi_online",
+      "title": "Cocktail Chaabi Maroc",
+      "subtitle": "Chaabi Maroc • Online",
+      "duration": "11:00",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/chaabi.maroc.mp3"
+    },
+    {
+      "id": "online_10",
+      "categoryId": "chaabi_nachat",
+      "title": "Chaabi Marocain Ambiance",
+      "subtitle": "Chaabi Nachat • Online",
+      "duration": "04:50",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Marocain.mp3"
+    },
+    {
+      "id": "online_11",
+      "categoryId": "chaabi_nayda",
+      "title": "Chaabi Marocain Nayda Non-Stop",
+      "subtitle": "Chaabi Nayda • Online",
+      "duration": "24:00",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Marocain.Nayda.m4a"
+    },
+    {
+      "id": "online_12",
+      "categoryId": "chaabi_nayda",
+      "title": "Chaabi Moroccan Nayda Remix",
+      "subtitle": "Chaabi Nayda • Online",
+      "duration": "06:00",
+      "streamUrl": "https://github.com"
+    },
+    {
+      "id": "online_13",
+      "categoryId": "chaabi_nayda",
+      "title": "Chaabi Nayda 3alwa Ambiance",
+      "subtitle": "Chaabi Nayda • Online",
+      "duration": "09:30",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Moroccan.Nayda.Top.Dj.Najim.mp3"
+    },
+    {
+      "id": "online_14",
+      "categoryId": "chaabi_nayda",
+      "title": "Chaabi Nayda Mix",
+      "subtitle": "Chaabi Nayda • Online",
+      "duration": "05:25",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Nayda.3alwa.Ambiance.mp3"
+    },
+    {
+      "id": "online_15",
+      "categoryId": "chaabi_mariage",
+      "title": "Chaabi Swakan Nayda Mariage",
+      "subtitle": "Chaabi Mariage • Online",
+      "duration": "09:45",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Nayda.mp3"
+    },
+    {
+      "id": "online_16",
+      "categoryId": "chaabi_nachat",
+      "title": "Chaabi Chikhat",
+      "subtitle": "Chaabi Nachat • Online",
+      "duration": "08:35",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi.Swakan.Nayda.cha3bi.Mariage.mp3"
+    },
+    {
+      "id": "online_17",
+      "categoryId": "chaabi_online",
+      "title": "Grand Cocktail Chaabi",
+      "subtitle": "Chaabi Maroc • Online",
+      "duration": "23:30",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi_Chikat.mp3"
+    },
+    {
+      "id": "online_18",
+      "categoryId": "chaabi_nachat",
+      "title": "Chehal Tsanitak Ma Jiti",
+      "subtitle": "Chaabi Nachat • Online",
+      "duration": "07:15",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chaabi__mp3.mp3"
+    },
+    {
+      "id": "online_19",
+      "categoryId": "chaabi_nachat",
+      "title": "Fraja Live",
+      "subtitle": "Chaabi Nachat • Online",
+      "duration": "06:15",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Chehal.Tsanitak.Ma.Jiti.mp3"
+    },
+    {
+      "id": "online_20",
+      "categoryId": "chaabi_mariage",
+      "title": "Ntiya Aamarte Dare",
+      "subtitle": "Chaabi Mariage • Online",
+      "duration": "19:20",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/FRAJALive.mp3"
+    },
+    {
+      "id": "online_21",
+      "categoryId": "chaabi_classic",
+      "title": "Samaoui",
+      "subtitle": "Chaabi Classic • Online",
+      "duration": "05:55",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/NTIYA_AAMARTE_DARE.mp3.mp3"
+    },
+    {
+      "id": "online_22",
+      "categoryId": "chaabi_nachat",
+      "title": "Shorha Siib Chaabi",
+      "subtitle": "Chaabi Nachat • Online",
+      "duration": "06:20",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Samaoui.mp3.mp3"
+    },
+    {
+      "id": "online_23",
+      "categoryId": "chaabi_mariage",
+      "title": "Swaken Li Ma3ndhach Ch3ar Tsalfo",
+      "subtitle": "Chaabi Mariage • Online",
+      "duration": "06:50",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/shorha.siib.chaabi.mp3.mp3"
+    },
+    {
+      "id": "online_24",
+      "categoryId": "chaabi_mariage",
+      "title": "Swaken Chaabi Mix",
+      "subtitle": "Chaabi Mariage • Online",
+      "duration": "11:40",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/SWAKEN.li.ma3ndhach.ch3ar.tsalfo.mp3.mp3"
+    },
+    {
+      "id": "online_25",
+      "categoryId": "chaabi_nachat",
+      "title": "Tomobil Rkebti Fiha",
+      "subtitle": "Chaabi Nachat • Online",
+      "duration": "06:25",
+      "streamUrl": "https://github.com/azeddine1991/chaabi-gold-audio/releases/download/v1.0/Swaken_Chaabi.mp3.m4a"
     }
   ]
 }
